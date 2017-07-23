@@ -72,17 +72,17 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 
 "key@":"key0/key1.../targetKey"                    // 引用赋值
 
-"key$":"SQL搜索表达式"                               // 模糊搜索
+"key$":"SQL搜索表达式"                              // 模糊搜索
 
-"key?":"正则表达式"                                  // 正则匹配
+"key?":"正则表达式"                                 // 正则匹配
 
-"key+":key指定类型的Object                           // 增加/扩展
+"key+":key指定类型的Object                          // 增加/扩展
 
-"key-":key指定类型的Object                           // 减少/去除 
+"key-":key指定类型的Object                          // 减少/去除 
 
 "name:alias"                                       // 新建别名
 
-"@key":key指定类型的Object                           // 关键词。如返回字段@columns、排序@order、自定义关键词@position
+"@key":key指定类型的Object                          // 关键词。如返回字段@columns、排序@order、自定义关键词@position
 ```
 
 <br />
