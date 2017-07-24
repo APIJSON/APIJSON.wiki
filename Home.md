@@ -82,7 +82,7 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 
 "name:alias"                                       // 新建别名
 
-"@key":key指定类型的Object                          // 关键词。如返回字段@columns、排序@order、自定义关键词@position
+"@key":key指定类型的Object                          // 关键词。如返回字段@column、排序@order、自定义关键词@position
 ```
 
 <br />
