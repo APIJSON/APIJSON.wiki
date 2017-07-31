@@ -12,7 +12,7 @@
 APIJSON：完全由请求指定返回内容 <br />
 
 ### 2.各种奇葩的缩写、混乱的命名
-传统RESTful：各种缩写、拼音、驼峰和非驼峰混用等，过分缩写或者用拼音的只能看文档才知道是什么，而且文档还很可能有错误。<br />
+传统RESTful：各种缩写、拼音、驼峰和非驼峰混用等，只有看文档才知道用哪个、才知道是什么，而且文档还很可能有错误。<br />
 例如 <br />
 评论数量可能是 commentCount, comment_count, cmt_count...<br />
 评论页码可能是 page, pageNum, page_number, page_num, pnum...<br />
