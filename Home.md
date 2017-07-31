@@ -104,7 +104,9 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 
 "@key":key指定类型的Object                          // 关键词。如返回字段@column、排序@order、自定义关键词@position
 ```
-
+<br />
+详细说明见通用文档中的功能符<br />
+https://github.com/TommyLemon/APIJSON#3.2
 <br />
 
 ## APIJSON，让接口和文档见鬼去吧！(点Star支持下吧^_^)
