@@ -63,7 +63,7 @@ APIJSON：前端/客户端调用接口>前端/客户端解析返回结果<br />
 APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据库并执行，然后返回对应结构和内容的JSON。<br />
 期间自动校验角色及对应的操作权限。还可自动校验内容，比如在数据库配置 <br />
 ```json
-"verify":{
+"VERIFY":{
   "type{}":[0,1,2]
 }
 ```
