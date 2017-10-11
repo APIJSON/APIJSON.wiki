@@ -87,7 +87,7 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 
 "key{}":[]                                         // 匹配选项范围
 
-"key{}":">=10,length(key)>1..."                    // 匹配条件范围
+"key{}":"<=10,length(key)>1..."                    // 匹配条件范围
 
 "key()":"function(Type0:value0,Type1:value1...)"   // 远程调用函数
 
