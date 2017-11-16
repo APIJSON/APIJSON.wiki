@@ -93,13 +93,13 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 
 "key@":"key0/key1.../targetKey"                    // 引用赋值
 
-"key$":"SQL搜索表达式"                              // 模糊搜索
+"key$":"%abc%"                                     // 模糊搜索
 
-"key?":"正则表达式"                                 // 正则匹配
+"key?":"^[0-9]+$"                                  // 正则匹配
 
-"key+":key指定类型的Object                          // 增加/扩展
+"key+":[1]                                         // 增加/扩展
 
-"key-":key指定类型的Object                          // 减少/去除 
+"key-":888.88                                      // 减少/去除 
 
 "name:alias"                                       // 新建别名
 
