@@ -103,7 +103,13 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 
 "name:alias"                                       // 新建别名
 
-"@key":key指定类型的Object                          // 关键词。如返回字段@column、排序@order、自定义关键词@position
+"@column":"id,sex,name"                            // 返回字段
+
+"@group":"userId"                                  // 分组方式
+
+"@having":"max(id)>=100"                           // 聚合函数
+
+"@order":"date-,name+"                             // 排序方式
 ```
 
 详细说明见通用文档中的 [功能符](https://github.com/TommyLemon/APIJSON#3.2)
