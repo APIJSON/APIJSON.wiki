@@ -112,7 +112,7 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 "@order":"date-,name+"                             // 排序方式
 ```
 
-详细说明见通用文档中的 [功能符](https://github.com/TommyLemon/APIJSON#3.2)
+详细说明见通用文档中的 [功能符](https://github.com/TommyLemon/APIJSON/blob/master/Document.md#3.2)
 
 <br />
 
