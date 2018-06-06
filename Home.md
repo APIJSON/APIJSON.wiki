@@ -116,5 +116,5 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 
 <br />
 
-## APIJSON，让接口和文档见鬼去吧！(右上角点Star支持下吧^_^)
+## 创作不易，您的支持是对作者的最大鼓励，右上角点Star支持下吧^_^
 [https://github.com/TommyLemon/APIJSON](https://github.com/TommyLemon/APIJSON)
