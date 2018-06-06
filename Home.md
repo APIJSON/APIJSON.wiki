@@ -29,7 +29,7 @@ APIJSON：只有十几个HTTP标准状态码，注释详细，即便不看注释
 
 ### 4.文档过时，与接口不同步
 传统RESTful：后端把接口改了没有及时通知，前端/客户端莫名其妙调了半天才发现<br />
-APIJSON：可以用 "@about":true 获取字段的所有属性，包括名称、类型、长度、默认值、注释等 <br />
+APIJSON：可以用 [APIJSONAuto在线工具](http://apijson.cn/) 查看测试用例、以及表和字段的属性，包括名称、类型、长度、默认值、注释等 <br />
 
 ### 5.应用界面和接口强耦合难分离
 传统RESTful：比如某个版本的QQ空间动态的JSON结构必须对应某个版本的某个接口，有时候JSON结构甚至是由后端拍脑袋决定的，不好用也得用<br />
@@ -116,5 +116,5 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 
 <br />
 
-## APIJSON，让接口和文档见鬼去吧！(点Star支持下吧^_^)
+## APIJSON，让接口和文档见鬼去吧！(右上角点Star支持下吧^_^)
 [https://github.com/TommyLemon/APIJSON](https://github.com/TommyLemon/APIJSON)
