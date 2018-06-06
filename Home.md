@@ -117,5 +117,5 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 <br />
 
 ### 后端接口和文档自动化，前端(客户端) 定制返回JSON的数据和结构！
-创作不易，您的支持是对作者的最大鼓励，右上角点Star支持下吧，谢谢^_^
+创作不易，您的支持是对作者的最大鼓励，右上角点Star支持下吧，谢谢 ^_^
 [https://github.com/TommyLemon/APIJSON](https://github.com/TommyLemon/APIJSON)
