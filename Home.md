@@ -98,7 +98,7 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 
 "key{}":[]                                         // 匹配选项范围
 
-"key{}":"<=10,length(key)>1..."                    // 匹配条件范围
+"key{}":"<=10;length(key)>1..."                    // 匹配条件范围
 
 "key()":"function(arg0,arg1...)"                   // 远程调用函数
 
@@ -121,6 +121,12 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 "@having":"max(id)>=100"                           // 聚合函数
 
 "@order":"date-,name+"                             // 排序方式
+
+"@schema":"sys"                                    // 集合空间
+
+"@database":"PostgreSQL"                           // 跨数据库
+
+"@role":"LOGIN"                                    // 访问角色
 ```
 
 详细说明见通用文档中的 [功能符](https://github.com/TommyLemon/APIJSON/blob/master/Document.md#3.2)
