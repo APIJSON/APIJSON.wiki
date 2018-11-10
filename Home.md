@@ -80,7 +80,7 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 }
 ```
 就能校验 type 的值是不是 0，1，2中的一个。<br />
-还有 "money{}":">0" 自动验证money是否>0, "phone?":"phone"自动验证phone是否真的是手机号等等。<br />
+还有 "money{}":">0" 自动验证money是否>0, "phone~":"phone"自动验证phone是否真的是手机号等等。<br />
 
 <br />
 <br />
