@@ -81,14 +81,15 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 ```
 就能校验 type 的值是不是 0，1，2中的一个。<br />
 还有 <br />
-"VERIFY": { "money{}":">0" } 自动验证money是否>0 <br />
-"TYPE": { "balance": "Double" } 自动验证balance类型是否为Double <br />
-"UNIQUE": "phone" 强制phone的值为数据库中没有的 <br />
-"NECESSARY": "id,name" 强制传id,name两个字段 <br />
-"DISALLOW": "balance" 禁止传balance字段 <br />
-"ADD": { "@role": "OWNER" } 如果没传@role就自动添加 <br />
-"PUT": { "id@": "User/id" } 强制放入键值对 <br />
-
+```javascript
+"VERIFY": { "money{}":">0" }  //自动验证money是否>0
+"TYPE": { "balance": "Double" } //自动验证balance类型是否为Double
+"UNIQUE": "phone" //强制phone的值为数据库中没有的
+"NECESSARY": "id,name" //强制传id,name两个字段
+"DISALLOW": "balance" //禁止传balance字段
+"ADD": { "@role": "OWNER" } //如果没传@role就自动添加
+"PUT": { "id@": "User/id" } //强制放入键值对
+```
 <br />
 <br />
 
