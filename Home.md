@@ -82,7 +82,7 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 就能校验 type 的值是不是 0，1，2中的一个。<br />
 还有 <br />
 ```js
-"VERIFY": { "money{}":">0" }                       //自动验证money是否>0
+"VERIFY": { "money&{}":">0,<=10000" }              //自动验证是否 money>0 & money<=10000
 "TYPE": { "balance": "Double" }                    //自动验证balance类型是否为Double
 "UNIQUE": "phone"                                  //强制phone的值为数据库中没有的
 "NECESSARY": "id,name"                             //强制传id,name两个字段
