@@ -111,9 +111,10 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 GET,HEAD,GETS,HEADS,POST,PUT,DELETE<br />
 
 请求结构：<br />
-{Table:{...}}
-{Table0:{...},Table1{...},Table2:{...}...}
-{"[]":{Table:{...}}}、{"[]":{Table0:{...},Table1{...},"Array0[]":{...},...}}<br />
+{Table:{...}} <br />
+{Table0:{...},Table1{...},Table2:{...}...} <br />
+{"[]":{Table:{...}}} <br />
+{"[]":{Table0:{...},Table1{...},"Array0[]":{...},...}} <br />
 等各种组合和嵌套<br />
 
 返回结构：<br />
