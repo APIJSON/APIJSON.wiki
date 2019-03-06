@@ -154,7 +154,7 @@ GET,HEAD,GETS,HEADS,POST,PUT,DELETE<br />
 
 "@schema":"sys"                                    // 集合空间
 
-"@database":"PostgreSQL"                           // 跨数据库
+"@database":"POSTGRESQL"                           // 跨数据库
 
 "@role":"LOGIN"                                    // 访问角色
 ```
