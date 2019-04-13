@@ -38,7 +38,7 @@ APIJSON：只有十几个HTTP标准状态码，注释详细，即便不看注释
 
 ### 5.文档过时，与接口不同步
 传统RESTful：后端把接口改了没有及时通知，前端/客户端莫名其妙调了半天才发现<br />
-APIJSON：可以用 [APIJSONAuto-自动化接口管理工具](http://apijson.org) 查看测试用例、以及表和字段的属性， <br />
+APIJSON：可以用 [APIJSONAuto-自动化接口管理工具](https://github.com/TommyLemon/APIJSONAuto) 查看测试用例、以及表和字段的属性， <br />
 包括名称、类型、长度、默认值、注释等 <br />
 
 ### 6.应用界面和接口强耦合难分离
