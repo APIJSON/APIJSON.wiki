@@ -125,7 +125,7 @@ GET,HEAD,GETS,HEADS,POST,PUT,DELETE<br />
 ```js
 "key[]":{}                                         // 查询数组
 
-"key{}":[]                                         // 匹配选项范围
+"key{}":[1,2,3]                                    // 匹配选项范围
 
 "key{}":"<=10;length(key)>1..."                    // 匹配条件范围
 
