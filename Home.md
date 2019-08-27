@@ -145,6 +145,8 @@ GET,HEAD,GETS,HEADS,POST,PUT,DELETE<br />
 
 "name:alias"                                       // 新建别名
 
+"@combine":"name~,tag~"                            // 条件组合
+
 "@column":"id,sex,name"                            // 返回字段
 
 "@group":"userId"                                  // 分组方式
@@ -156,6 +158,8 @@ GET,HEAD,GETS,HEADS,POST,PUT,DELETE<br />
 "@schema":"sys"                                    // 集合空间
 
 "@database":"POSTGRESQL"                           // 跨数据库
+
+"@explain":true                                    // 性能分析
 
 "@role":"LOGIN"                                    // 访问角色
 ```
