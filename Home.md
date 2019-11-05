@@ -92,7 +92,7 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 "UNIQUE": "phone"                                  //强制phone的值为数据库中没有的
 "NECESSARY": "id,name"                             //强制传id,name两个字段
 "DISALLOW": "balance"                              //禁止传balance字段
-"ADD": { "@role": "OWNER" }                        //如果没传@role就自动添加
+"INSERT": { "@role": "OWNER" }                        //如果没传@role就自动添加
 "UPDATE": { "id@": "User/id" }                     //强制放入键值对
 ```
 <br />
