@@ -95,7 +95,7 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 "INSERT": { "@role": "OWNER" }                     //如果没传@role就自动添加
 "UPDATE": { "id@": "User/id" }                     //强制放入键值对
 ```
-全部操作符见 [Operation.java](https://github.com/APIJSON/APIJSON/blob/master/APIJSON-Java-Server/APIJSONORM/src/main/java/apijson/server/Operation.java) 的注释
+全部操作符见 [Operation.java](https://github.com/APIJSON/APIJSON/blob/master/APIJSON-Java-Server/APIJSONORM/src/main/java/apijson/orm/Operation.java) 的注释
 <br />
 <br />
 
