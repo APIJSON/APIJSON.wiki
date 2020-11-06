@@ -95,7 +95,7 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 "INSERT": { "@role": "OWNER" }                     //如果没传@role就自动添加
 "UPDATE": { "id@": "User/id" }                     //强制放入键值对
 ```
-全部操作符见 [Operation.java](https://github.com/APIJSON/APIJSON/blob/master/APIJSONORM/src/main/java/apijson/orm/Operation.java) 的注释
+全部操作符见 [Operation.java](https://github.com/Tencent/APIJSON/blob/master/APIJSONORM/src/main/java/apijson/orm/Operation.java) 的注释
 <br />
 <br />
 
@@ -168,10 +168,10 @@ GET,HEAD,GETS,HEADS,POST,PUT,DELETE<br />
 "@role":"LOGIN"                                    // 访问角色
 ```
 
-详细说明见通用文档中的 [功能符](https://github.com/TommyLemon/APIJSON/blob/master/Document.md#3.2)
+详细说明见通用文档中的 [功能符](https://github.com/Tencent/APIJSON/blob/master/Document.md#3.2)
 
 <br />
 
 ### 后端接口和文档自动化，前端(客户端) 定制返回JSON的数据和结构！
 创作不易，右上角点 ⭐Star 支持下吧，谢谢 ^_^ <br />
-[https://github.com/TommyLemon/APIJSON](https://github.com/TommyLemon/APIJSON)
+https://github.com/Tencent/APIJSON
