@@ -88,7 +88,7 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 还有 <br />
 ```js
 "VERIFY": { "money&{}":">0,<=10000" }              //自动验证是否 money>0 & money<=10000
-"TYPE": { "balance": "DECIMAL" }                    //自动验证balance类型是否为BigDecimal
+"TYPE": { "balance": "DECIMAL" }                   //自动验证balance类型是否为BigDecimal
 "UNIQUE": "phone"                                  //强制phone的值为数据库中没有的
 "MUST": "id,name"                                  //强制传id,name两个字段
 "REFUSE": "balance"                                //禁止传balance字段
