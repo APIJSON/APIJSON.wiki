@@ -90,8 +90,8 @@ APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据�
 "VERIFY": { "money&{}":">0,<=10000" }              //自动验证是否 money>0 & money<=10000
 "TYPE": { "balance": "Double" }                    //自动验证balance类型是否为Double
 "UNIQUE": "phone"                                  //强制phone的值为数据库中没有的
-"NECESSARY": "id,name"                             //强制传id,name两个字段
-"DISALLOW": "balance"                              //禁止传balance字段
+"MUST": "id,name"                                  //强制传id,name两个字段
+"REFUSE": "balance"                                //禁止传balance字段
 "INSERT": { "@role": "OWNER" }                     //如果没传@role就自动添加
 "UPDATE": { "id@": "User/id" }                     //强制放入键值对
 ```
