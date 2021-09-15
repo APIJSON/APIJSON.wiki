@@ -79,7 +79,7 @@ https://github.com/Tencent/APIJSON/issues/132
 <br />
 
 ## 实现原理：
-APIJSON-Server将APIJSON格式的请求JSON自动转换为SQL语句连接数据库并执行，<br />
+APIJSONORM 将 APIJSON 格式的请求 JSON 自动转换为 SQL 语句连接数据库并执行，<br />
 然后返回对应结构和内容的JSON，期间自动校验角色及对应的操作权限、自动防 SQL 注入。<br />
 还可自动校验内容，比如在数据库配置 <br />
 ```json
