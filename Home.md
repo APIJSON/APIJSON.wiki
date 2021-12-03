@@ -83,7 +83,7 @@ https://github.com/Tencent/APIJSON/issues/132
 ## 实现原理：
 APIJSONORM 将 APIJSON 格式的请求 JSON 自动转换为 SQL 语句连接数据库并执行，<br />
 然后返回对应结构和内容的JSON，期间自动校验角色及对应的操作权限、自动防 SQL 注入。<br />
-具体可观看开源中国 Gitee Meetup 的视频讲解 [APIJSON - 零代码接口和文档 ORM 库](https://www.bilibili.com/video/BV1Tv411t74v?p=1)。 <br />
+(具体见 [如何实现其它语言的 APIJSON？](https://github.com/Tencent/APIJSON/issues/38) 以及开源中国 Gitee Meetup 的视频讲解 [APIJSON-零代码接口和文档 ORM 库](https://www.bilibili.com/video/BV1Tv411t74v?p=1))
 
 还可自动校验内容，比如在数据库配置 <br />
 ```json
