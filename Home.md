@@ -103,9 +103,8 @@ APIJSONORM 将 APIJSON 格式的请求 JSON 自动转换为 SQL 语句连接数�
 "UPDATE": { "id@": "User/id" }                     //强制放入键值对
 ```
 全部操作符见 [Operation.java](https://github.com/Tencent/APIJSON/blob/master/APIJSONORM/src/main/java/apijson/orm/Operation.java) 的注释
+
 ![image](https://user-images.githubusercontent.com/5738175/158024310-8dee25dc-d793-4e06-86d8-06b34c025bd4.png)
-
-
 <br />
 <br />
 
