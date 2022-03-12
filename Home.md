@@ -179,6 +179,10 @@ GET,HEAD,GETS,HEADS,POST,PUT,DELETE<br />
 
 详细说明见通用文档中的 [功能符](https://github.com/Tencent/APIJSON/blob/master/Document.md#3.2)
 
+![APIJSON_Auto_summary](https://user-images.githubusercontent.com/5738175/158024461-2e9c24f8-7337-42d6-8bfd-2102b9a94a0f.jpg)
+![](https://raw.githubusercontent.com/TommyLemon/StaticResources/master/APIJSON/APIJSON_query_summary.gif) 
+
+
 <br />
 
 ### 后端接口和文档自动化，前端(客户端) 定制返回JSON的数据和结构！
