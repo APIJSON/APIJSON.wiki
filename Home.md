@@ -184,6 +184,8 @@ GET,HEAD,GETS,HEADS,POST,PUT,DELETE<br />
 
 "@database":"POSTGRESQL"                           // 跨数据库
 
+"@datasource":"DRUID"                              // 多数据源
+
 "@explain":true                                    // 性能分析
 
 "@role":"LOGIN"                                    // 访问角色
