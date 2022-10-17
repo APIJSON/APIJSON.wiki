@@ -121,7 +121,7 @@ APIJSONORM 将 APIJSON 格式的请求 JSON 自动转换为 SQL 语句连接数�
 "INSERT": { "@role": "OWNER" }                     //如果没传@role就自动添加
 "UPDATE": { "id@": "User/id" }                     //强制放入键值对
 ```
-全部操作符见 [Operation.java](https://github.com/Tencent/APIJSON/blob/master/APIJSONORM/src/main/java/apijson/orm/Operation.java) 的注释
+全部操作符见 [Operation.java](https://github.com/Tencent/APIJSON/blob/master/APIJSONORM/src/main/java/apijson/orm/Operation.java) 的注释，内置角色见 [AbstractVerifier.java](https://github.com/Tencent/APIJSON/blob/master/APIJSONORM/src/main/java/apijson/orm/AbstractVerifier.java#L79-L101) 的角色常量。
 
 ![image](https://user-images.githubusercontent.com/5738175/158024310-8dee25dc-d793-4e06-86d8-06b34c025bd4.png)
 <br />
@@ -207,5 +207,5 @@ GET,HEAD,GETS,HEADS,POST,PUT,DELETE<br />
 <br />
 
 ### 后端接口和文档零代码，前端(客户端) 定制返回JSON的数据和结构！
-创作不易，右上角点 ⭐Star 支持下吧，谢谢 ^_^ <br />
+创作不易、坚持更难，右上角点 ⭐Star 支持下吧，谢谢 ^_^ <br />
 https://github.com/Tencent/APIJSON
