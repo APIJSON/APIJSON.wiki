@@ -104,6 +104,10 @@ APIJSONORM 将 APIJSON 格式的请求 JSON 自动转换为 SQL 语句连接数�
 然后返回对应结构和内容的JSON，期间自动校验角色及对应的操作权限、自动防 SQL 注入。<br />
 (具体见 [如何实现其它语言的 APIJSON？](https://github.com/Tencent/APIJSON/issues/38) 以及开源中国 Gitee Meetup 的视频讲解 [APIJSON-零代码接口和文档 ORM 库](https://www.bilibili.com/video/BV1Tv411t74v?p=1))
 
+内置角色见 [AbstractVerifier.java](https://github.com/Tencent/APIJSON/blob/master/APIJSONORM/src/main/java/apijson/orm/AbstractVerifier.java#L79-L101) 的角色常量。
+![image](https://user-images.githubusercontent.com/5738175/196767272-267e6cef-51fd-4718-bff9-41216317620c.png)
+
+
 还可自动校验内容，比如在数据库配置 <br />
 ```json
 "VERIFY":{
@@ -121,9 +125,11 @@ APIJSONORM 将 APIJSON 格式的请求 JSON 自动转换为 SQL 语句连接数�
 "INSERT": { "@role": "OWNER" }                                    // 如果没传 @role 就自动添加
 "UPDATE": { "id@": "User/id" }                                    // 强制放入键值对
 ```
-全部操作符见 [Operation.java](https://github.com/Tencent/APIJSON/blob/master/APIJSONORM/src/main/java/apijson/orm/Operation.java) 的注释，内置角色见 [AbstractVerifier.java](https://github.com/Tencent/APIJSON/blob/master/APIJSONORM/src/main/java/apijson/orm/AbstractVerifier.java#L79-L101) 的角色常量。
+全部操作符见 [Operation.java](https://github.com/Tencent/APIJSON/blob/master/APIJSONORM/src/main/java/apijson/orm/Operation.java) 的注释
 
 ![image](https://user-images.githubusercontent.com/5738175/158024310-8dee25dc-d793-4e06-86d8-06b34c025bd4.png)
+
+
 <br />
 <br />
 
