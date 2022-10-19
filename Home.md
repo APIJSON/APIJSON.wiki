@@ -113,13 +113,13 @@ APIJSONORM 将 APIJSON 格式的请求 JSON 自动转换为 SQL 语句连接数�
 就能校验 type 的值是不是 0，1，2中的一个。<br />
 还有 <br />
 ```js
-"VERIFY": { "money&{}":">0,<=10000", "key()":"verifyAccess()" }  // 自动验证是否 money>0 & money<=10000，通过远程函数自定义验证权限
-"TYPE": { "balance": "DECIMAL" }                                 // 自动验证 balance 类型是否为 BigDecimal
-"UNIQUE": "phone"                                                // 强制 phone 的值为数据库中没有的
-"MUST": "id,name"                                                // 强制传 id,name 两个字段
-"REFUSE": "balance"                                              // 禁止传 balance 字段
-"INSERT": { "@role": "OWNER" }                                   // 如果没传 @role 就自动添加
-"UPDATE": { "id@": "User/id" }                                   // 强制放入键值对
+"VERIFY": { "money&{}":">0,<=10000", "key-()":"verifyAccess()" }  // 自动验证是否 money>0 & money<=10000，通过远程函数自定义验证权限
+"TYPE": { "balance": "DECIMAL" }                                  // 自动验证 balance 类型是否为 BigDecimal
+"UNIQUE": "phone"                                                 // 强制 phone 的值为数据库中没有的
+"MUST": "id,name"                                                 // 强制传 id,name 两个字段
+"REFUSE": "balance"                                               // 禁止传 balance 字段
+"INSERT": { "@role": "OWNER" }                                    // 如果没传 @role 就自动添加
+"UPDATE": { "id@": "User/id" }                                    // 强制放入键值对
 ```
 全部操作符见 [Operation.java](https://github.com/Tencent/APIJSON/blob/master/APIJSONORM/src/main/java/apijson/orm/Operation.java) 的注释，内置角色见 [AbstractVerifier.java](https://github.com/Tencent/APIJSON/blob/master/APIJSONORM/src/main/java/apijson/orm/AbstractVerifier.java#L79-L101) 的角色常量。
 
